@@ -1,9 +1,12 @@
 package entity;
 
+import anotations.GetCodigoAnotation;
 import interfacesDAO.ICodigoDoProduto;
 
 public class Produto implements ICodigoDoProduto {
     private String nome;
+
+    @GetCodigoAnotation()
     private String ean;
 
     public Produto() {}
